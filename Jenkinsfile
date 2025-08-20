@@ -13,7 +13,7 @@ pipeline {
     stages {
         stage('Clone Repository') {
             steps {
-                echo 'Repo Cloning from git masimgul81...'
+                echo 'Repo Cloning from git...'
                 git branch: 'main', url: 'https://github.com/masimgul81/mega_proj.git'
             }
         }
